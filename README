@@ -1,0 +1,56 @@
+Financial Chatbot
+This is a single-page application (SPA) built with Next.js that functions as an AI-powered financial chatbot. It provides real-time, conversational financial advice by leveraging the Cohere API. The application features a clean, responsive user interface and is designed for a seamless user experience on both desktop and mobile devices.
+
+Features
+Real-time Chat: A dynamic chat interface that updates instantly as the user and AI exchange messages.
+
+Conversational AI: Utilizes the Cohere API to generate accurate and context-aware responses to financial queries.
+
+Responsive Design: Optimized for all screen sizes, ensuring a great experience on phones, tablets, and desktops.
+
+Explanation
+The application operates on a "serverless" architecture, meaning there is no custom backend server to manage. The logic for fetching the AI's responses resides directly in the frontend code. When a user sends a message, the application sends a direct fetch request to the Cohere API's generateContent endpoint, passing the user's message as part of the request body.
+
+This approach simplifies the project and reduces hosting costs by eliminating the need for a separate backend service like Render or Railway.
+
+Getting Started
+To run this project locally, follow these steps.
+
+Prerequisites
+Node.js: Make sure you have Node.js and npm installed on your machine.
+
+Git: Ensure Git is installed to clone the repository.
+
+Cohere API Key: You'll need a Cohere API key to power the chatbot.
+
+Local Setup
+Clone the Repository: Open your terminal and clone the project from GitHub.
+
+git clone [https://github.com/Vaishnavik7601/financial-chatbot.git](https://github.com/Vaishnavik7601/financial-chatbot.git)
+cd financial-chatbot
+
+Install Dependencies: Navigate to the project directory and install all the required Node.js packages.
+
+npm install
+
+Set Up Environment Variables: The application needs your Cohere API key to function. Create a file named .env.local in the root directory of the project and add your API key to it.
+
+COHERE_API_KEY="YOUR_COHERE_API_KEY_HERE"
+
+Make sure to replace YOUR_COHERE_API_KEY_HERE with your actual key.
+
+Run the Development Server: Start the application in development mode.
+
+npm run dev
+
+The application will now be running on http://localhost:3000. Open your browser and navigate to this address to see the chatbot in action.
+
+Deployment
+This application is designed to be easily deployed to services that support Next.js, like Vercel.
+
+Vercel Deployment
+Log in to your Vercel account and import your GitHub repository.
+
+During the setup, add your Cohere API key as an environment variable with the name COHERE_API_KEY.
+
+Vercel will automatically build and deploy your application. Any future pushes to your main branch on GitHub will automatically trigger a new deployment.
